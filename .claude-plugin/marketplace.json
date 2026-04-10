@@ -1,0 +1,38 @@
+{
+  "name": "voice-to-instrument-skills",
+  "owner": {
+    "name": "Voice to Instrument Team"
+  },
+  "metadata": {
+    "description": "Free, open-source Agent Skills for voice-to-instrument AI music production. Covers recording best practices, instrument-specific tips, and prompt engineering for voice-to-piano, voice-to-guitar, voice-to-violin, and more.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "voice-to-instrument-guide",
+      "version": "1.0.0",
+      "description": "Expert guidance for converting voice recordings into realistic instrument sounds using AI tools. Teaches Claude recording best practices, instrument-specific tips (piano, guitar, violin, drums, saxophone, flute, cello, trumpet, bass, clarinet), prompt engineering for music AI, and troubleshooting common issues.",
+      "author": {
+        "name": "Voice to Instrument Team"
+      },
+      "homepage": "https://voicetoinstrument.com/blog/claude-skill-voice-to-instrument-guide",
+      "repository": "https://github.com/stark-ydq/voice-to-instrument-skills",
+      "license": "MIT",
+      "keywords": [
+        "music",
+        "voice",
+        "instrument",
+        "ai-music",
+        "voice-conversion",
+        "piano",
+        "guitar",
+        "violin",
+        "drums",
+        "saxophone"
+      ],
+      "category": "creative",
+      "tags": ["music", "audio", "creative", "guide"],
+      "source": "./voice-to-instrument-guide"
+    }
+  ]
+}
